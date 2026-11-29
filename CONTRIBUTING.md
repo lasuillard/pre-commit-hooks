@@ -1,8 +1,8 @@
-# 👥 Development guide
+# Development guide
 
 This is a personal project. Although it is public and open-source, contributions are not accepted. This document describes how to develop and test pre-commit hooks locally.
 
-## 🛠️ Tech stack
+## Tech stack
 
 This project uses the following tech stack:
 
@@ -11,7 +11,7 @@ This project uses the following tech stack:
 - [Ruff](https://docs.astral.sh/ruff/) to lint and format Python code, and [mypy](https://mypy-lang.org/) for type checking
 - [pytest](https://docs.pytest.org/en/latest) for testing
 
-## 📂 Key directory structure
+## Key directory structure
 
 - `pre_commit_hooks/`: The project's source code
 - `tests/`: Project tests
@@ -19,11 +19,11 @@ This project uses the following tech stack:
 - `Justfile`: Commands for development
 - `pyproject.toml`: Project dependencies and configuration
 
-## 🔧 Set up the development environment
+## Set up the development environment
 
 To work on this project, you must have the following tools installed:
 
-### ❄️ Tools managed via Nix Flakes
+### Tools managed via Nix Flakes
 
 This repository uses [Nix Flakes](https://nix.dev/concepts/flakes.html) to manage tools. The following tools will be automatically installed (requires `nix` to be installed):
 
@@ -71,11 +71,11 @@ alloy-format.........................................(no files to check)Skipped
 [INFO] Restored changes from /tmp/tmpukfbfrjl/patch1781346949-237959.
 ```
 
-## ✅ Verifying changes
+## Verifying changes
 
 Before pushing changes, verify they adhere to the project's coding standards. Run `just ci` to execute all necessary linters, formatters, and tests. Alternatively, you can let the `pre-commit` hooks handle this automatically.
 
-## 🚀 Publishing pre-commit hooks
+## Publishing pre-commit hooks
 
 > [!NOTE]
 > This project is not published to PyPI because pre-commit natively supports Git repositories.
