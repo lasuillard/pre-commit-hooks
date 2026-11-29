@@ -37,7 +37,7 @@ Simply run `nix develop` to start the development environment, then run `just in
 
 If you prefer using a [Dev Container](https://containers.dev), a configuration file ([devcontainer.json](./.devcontainer.example/devcontainer.json)) is provided with Nix pre-installed.
 
-## ⌨️ Developing pre-commit hooks
+## Developing pre-commit hooks
 
 This project provides pre-commit hooks as small, self-contained CLI programs. The `pyproject.toml` file contains the following configuration:
 
