@@ -6,7 +6,7 @@
 
 Personal pre-commit hooks for common developer tasks.
 
-## 🪝 Available hooks
+## Available hooks
 
 See the [.pre-commit-hooks.yaml](./.pre-commit-hooks.yaml) file for available hooks.
 
@@ -60,10 +60,10 @@ Options:
 
 Reformats `.alloy` files using `alloy fmt`. See `alloy fmt --help` for available options.
 
-## 🧑‍💻 Development
+## Development
 
 See the [CONTRIBUTING.md](./CONTRIBUTING.md) file for development instructions.
 
-## 📜 License
+## License
 
 This project is licensed under the MIT License.
